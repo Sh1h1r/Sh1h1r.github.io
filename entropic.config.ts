@@ -52,7 +52,7 @@ export default {
   home: {
     sectionPrefix: undefined,
     itemPrefix: undefined,
-   asciiArt: `
+    asciiArt: `
   ██████  ██░ ██  ██▓ ██░ ██  ██▓ ██▀███  
 ▒██    ▒ ▓██░ ██▒▓██▒▓██░ ██▒▓██▒▓██ ▒ ██▒
 ░ ▓██▄   ▒██▀▀██░▒██▒▒██▀▀██░▒██▒▓██ ░▄█ ▒
@@ -63,58 +63,58 @@ export default {
 ░  ░  ░   ░  ░░ ░ ▒ ░ ░  ░░ ░ ▒ ░  ░░   ░ 
       ░   ░  ░  ░ ░   ░  ░  ░ ░     ░
    `,
-  
-     sections: [
-    {
-      title: "Hi, I'm Shihir",
-      items: [
-        {
-          label: "A CSE student diving into cybersecurity and exploring my interests."
-        }
-      ]
-    },
-    {
-      title: "about me",
-      items: [
-        {
-          label: "Read more about me",
-          href: "/about/"
-        }
-      ]
-    },
-    {
-      title: "projects",
-      items: [
-        {
-          label: "IDS project",
-          href: "/projects/ids/"
-        },
-        {
-          label: "TCP chat server",
-          href: "/projects/tcp-chat-server/"
-        }
-      ]
-    },
-    {
-      title: "learning",
-      items: [
-        {
-          label: "What I'm currently learning",
-          href: "/learning/"
-        }
-      ]
-    },
-    {
-      title: "blogs",
-      items: [
-        {
-          label: "Read my blogs and devlogs",
-          href: "/blogs/"
-        }
-      ]
-    }
-  ]
-},
+
+    sections: [
+      {
+        title: "Hi, I'm Shihir",
+        items: [
+          {
+            label: "A CSE student diving into cybersecurity and exploring my interests."
+          }
+        ]
+      },
+      {
+        title: "about me",
+        items: [
+          {
+            label: "Read more about me",
+            href: "/about/"
+          }
+        ]
+      },
+      {
+        title: "projects",
+        items: [
+          {
+            label: "IDS project",
+            href: "/projects/ids/"
+          },
+          {
+            label: "TCP chat server",
+            href: "/projects/tcp-chat-server/"
+          }
+        ]
+      },
+      {
+        title: "learning",
+        items: [
+          {
+            label: "What I'm currently learning",
+            href: "/learning/"
+          }
+        ]
+      },
+      {
+        title: "blogs",
+        items: [
+          {
+            label: "Read my blogs and devlogs",
+            href: "/blogs/"
+          }
+        ]
+      }
+    ]
+  },
   // Article features and reading behavior.
   philes: {
     // Inspect selected numbers and bytes. Defaults to true; false disables it.
@@ -135,34 +135,34 @@ export default {
   // clicked.
   // imageSrc: /assets/88x31/name.gif maps to public/assets/88x31/name.gif;
   // HTTP(S) image URLs also work.
-buttons: {
-  shuffleOnBuild: false,
+  buttons: {
+    shuffleOnBuild: false,
 
-  items: [
-    {
-      label: "GitHub",
-      href: "https://github.com/Sh1h1r",
-      imageSrc: "/assets/88x31/github.png"
-    },
-    {
-      label: "LinkedIn",
-      href: "https://linkedin.com/in/shihir-yadav-34242434b",
-      imageSrc: "/assets/88x31/linkedin.png"
-    },
-    {
-      label: "E-mail",
-      href: "mailto:shihir.yad@gmail.com",
-      imageSrc: "/assets/88x31/email.gif"
-    },
-    {
-      label: "Discord",
-      href: "https://discord.com/users/882224550685835326",
-      imageSrc: "/assets/88x31/discord.gif"
-    }
-  ],
+    items: [
+      {
+        label: "GitHub",
+        href: "https://github.com/Sh1h1r",
+        imageSrc: "/assets/88x31/github.png"
+      },
+      {
+        label: "LinkedIn",
+        href: "https://linkedin.com/in/shihir-yadav-34242434b",
+        imageSrc: "/assets/88x31/linkedin.png"
+      },
+      {
+        label: "E-mail",
+        href: "mailto:shihir.yad@gmail.com",
+        imageSrc: "/assets/88x31/email.gif"
+      },
+      {
+        label: "Discord",
+        href: "https://discord.com/users/882224550685835326",
+        imageSrc: "/assets/88x31/discord.gif"
+      }
+    ],
 
-  artwork: false
-},
+    artwork: false
+  },
   theme: {
     // theme.appearance groups are colors, fonts, and sizing; supply only the
     // fields you want to override.

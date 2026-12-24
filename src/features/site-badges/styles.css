@@ -502,14 +502,14 @@
     margin-inline: 0;
     padding-inline: 0;
   }
-  
+
   .site-badges .badge-panel {
     width: max-content;
     max-width: none;
     margin-left: 0;
     margin-right: 0;
   }
-  
+
   .site-badges .badge-actions {
     display: flex;
     flex-wrap: nowrap;
@@ -518,7 +518,7 @@
     overflow: visible;
     max-width: none;
   }
-  
+
   .site-badges .badge-actions > li {
     flex: 0 0 auto;
   }

@@ -12,14 +12,7 @@ export type ArtworkImage = {
 };
 
 export type ArtworkPlacement =
-  | "top"
-  | "top-left"
-  | "top-right"
-  | "bottom"
-  | "bottom-left"
-  | "bottom-right"
-  | "left"
-  | "right";
+  "top" | "top-left" | "top-right" | "bottom" | "bottom-left" | "bottom-right" | "left" | "right";
 
 export type BadgeArtwork = ArtworkImage & {
   readonly placement?: ArtworkPlacement;

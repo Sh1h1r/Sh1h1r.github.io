@@ -18,17 +18,8 @@ const { asciiText, asciiHtml, homeText } = renderHome(Astro.props.volumes);
         ? JSON.stringify(effectsConfig.homeAsciiGlitch)
         : undefined}
     >
-      <pre
-        id="home-ascii"
-        class="textmode-pre home-pre ascii-pre"
-        data-ascii-text={asciiText}
-        set:html={asciiHtml}
-      />
-      <pre
-        id="home-ascii-glitch"
-        class="textmode-pre home-pre ascii-pre ascii-glitch"
-        aria-hidden="true"
-      ></pre>
+      <pre id="home-ascii" class="textmode-pre home-pre ascii-pre" data-ascii-text={asciiText} set:html={asciiHtml} />
+      <pre id="home-ascii-glitch" class="textmode-pre home-pre ascii-pre ascii-glitch" aria-hidden="true"></pre>
     </div>
 
     <PreBlock class="home-pre" html={homeText} />

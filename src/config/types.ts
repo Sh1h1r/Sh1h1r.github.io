@@ -73,8 +73,7 @@ type WkdSettings = {
 };
 
 export type WkdConfig =
-  | ({ readonly enabled: true } & WkdSettings)
-  | ({ readonly enabled: false } & Partial<WkdSettings>);
+  ({ readonly enabled: true } & WkdSettings) | ({ readonly enabled: false } & Partial<WkdSettings>);
 
 /** Optional fields set to undefined inherit defaults just like omitted fields. */
 export type EntropicConfig = {

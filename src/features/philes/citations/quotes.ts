@@ -3,8 +3,7 @@ import { CITATION_LIMITS, quoteText } from "./limits";
 type Span = { text: number; source: number; length: number };
 type Quote = { exact: string; prefix: string; suffix: string };
 export type CitationMatch =
-  | { status: "found"; start: number; end: number }
-  | { status: "missing" | "ambiguous" | "invalid" };
+  { status: "found"; start: number; end: number } | { status: "missing" | "ambiguous" | "invalid" };
 
 const compact = (text: string): string => text.replace(/\s+/gu, "");
 
