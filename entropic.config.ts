@@ -36,9 +36,8 @@ export default {
   site: {
     url: "https://sh1h1r.github.io",
     name: "Shihir",
-    description:
-      "Shihir's personal website, projects, cybersecurity learning, and devlogs.",
-  
+    description: "Shihir's personal website, projects, cybersecurity learning, and devlogs.",
+
     socialImage: {
       src: "/assets/social/entropic-og.jpg",
       alt: "Shihir's personal website",
