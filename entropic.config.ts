@@ -34,16 +34,14 @@ export default {
   // Site identity. url is an HTTP(S) origin without a subpath, query, or
   // fragment; canonical links, Open Graph, RSS, and sitemap addresses use it.
   site: {
-    url: "https://www.cubeyond.net/",
-    name: "Entropic",
-    description: "Security research, reverse engineering, exploitation notes, and CTF write-ups.",
-    // Sharing image: src is a path from public/ (starting with /), or an
-    // absolute HTTP(S) URL. width and height are the image dimensions in px.
-    // alt conveys the image's meaningful text/content for accessibility.
-    // type is the actual image MIME type; omit it if unknown.
+    url: "https://sh1h1r.github.io",
+    name: "Shihir",
+    description:
+      "Shihir's personal website, projects, cybersecurity learning, and devlogs.",
+  
     socialImage: {
       src: "/assets/social/entropic-og.jpg",
-      alt: "Entropic — Research Philes: vulnerability research, reverse engineering, and exploitation notes.",
+      alt: "Shihir's personal website",
       type: "image/jpeg",
       width: 1200,
       height: 630
