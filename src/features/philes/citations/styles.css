@@ -1,0 +1,86 @@
+@import "../../../styles/layers.css";
+
+@layer components.features {
+  ::highlight(entropic-fragment) {
+    background-color: transparent;
+  }
+  .fragment-panel {
+    width: max-content;
+  }
+  .fragment-kind {
+    color: color-mix(in srgb, var(--fg) 60%, var(--bg));
+  }
+  .fragment-field {
+    position: relative;
+    max-height: min(240px, 40dvh);
+    overflow: hidden;
+  }
+  .fragment-url {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 0;
+    background: transparent;
+    color: var(--link);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    resize: none;
+    scrollbar-width: thin;
+    user-select: text;
+  }
+  /* The same text and typography size the native field in Firefox too,
+     including after a viewport or font change, without resize measurements. */
+  .fragment-url-size {
+    visibility: hidden;
+    user-select: none;
+  }
+  textarea.fragment-url {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+  .fragment-message {
+    margin: 0;
+    padding: 12px;
+    color: var(--fg);
+  }
+  [data-fragment-status][hidden] {
+    display: none;
+  }
+  .fragment-notice {
+    position: fixed;
+    z-index: 80;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+    width: max-content;
+    max-width: calc(100vw - 24px);
+    margin: 0;
+    padding: 8px 12px;
+    border: 1px solid color-mix(in srgb, var(--link) 40%, var(--bg));
+    background: var(--bg);
+    color: var(--fg);
+    font: 14px / 20px var(--text-font);
+  }
+  @media (pointer: coarse) {
+    .phile-selection .fragment-url {
+      font-size: 16px;
+    }
+  }
+}
+
+@layer responsive {
+  @media (max-width: 760px) {
+    .fragment-field {
+      max-height: min(200px, 40dvh);
+    }
+
+    .fragment-url,
+    .fragment-message {
+      padding: 8px;
+    }
+  }
+}

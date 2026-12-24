@@ -1,0 +1,107 @@
+@import "../../../styles/layers.css";
+
+@layer components.features {
+  .phile-selection {
+    --selection-control-size: 28px;
+    --selection-row-size: 0px;
+    --selection-panel-width: 392px;
+    --selection-panel-height: 100dvh;
+    position: fixed;
+    z-index: 80;
+    width: max-content;
+    max-width: var(--selection-width, calc(100vw - 24px));
+    color: var(--fg);
+    font-family: var(--text-font);
+    font-size: var(--text-size);
+    line-height: 20px;
+    text-align: left;
+  }
+  .phile-selection[hidden],
+  .phile-selection [hidden] {
+    display: none;
+  }
+  .phile-selection button,
+  .phile-selection select,
+  .phile-selection textarea {
+    border-radius: 0;
+    font: inherit;
+    text-align: inherit;
+  }
+  .phile-selection button,
+  .phile-selection select {
+    cursor: pointer;
+  }
+  .phile-selection :is(button, select, textarea):focus-visible {
+    outline: 1px solid var(--link);
+    outline-offset: -3px;
+  }
+  .selection-actions,
+  .selection-panel {
+    /* The outer wrapper keeps placement in viewport pixels. */
+    zoom: var(--reading-tool-scale);
+  }
+  .selection-actions {
+    display: flex;
+    border: 1px solid color-mix(in srgb, var(--link) 55%, var(--bg));
+    background: var(--bg);
+  }
+  .selection-trigger {
+    min-height: var(--selection-control-size);
+    padding: 4px 8px;
+    border: 0;
+    background: transparent;
+    color: var(--link);
+  }
+  .selection-trigger:hover {
+    background: var(--link-hover-bg);
+    color: var(--link-hover);
+  }
+  .selection-panel {
+    box-sizing: border-box;
+    width: var(--selection-panel-width);
+    max-width: min(
+      var(--selection-panel-width),
+      calc(var(--selection-width, calc(100vw - 24px)) / var(--reading-tool-scale))
+    );
+    max-height: calc(
+      min(var(--selection-panel-height), var(--selection-height, calc(100dvh - 24px))) /
+      var(--reading-tool-scale)
+    );
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-width: thin;
+    border: 1px solid color-mix(in srgb, var(--link) 55%, var(--bg));
+    background: var(--bg);
+    outline: none;
+  }
+  .selection-heading {
+    padding: 8px 12px;
+    border-bottom: 1px solid color-mix(in srgb, var(--link) 22%, var(--bg));
+    color: var(--link);
+  }
+  @media (pointer: coarse) {
+    .phile-selection {
+      --selection-control-size: 44px;
+      --selection-row-size: 44px;
+    }
+  }
+}
+
+@layer responsive {
+  @media (max-width: 760px) {
+    .phile-selection {
+      --selection-control-size: 40px;
+      --selection-row-size: 32px;
+      --selection-panel-height: min(360px, 60dvh);
+      line-height: 18px;
+    }
+
+    .selection-trigger {
+      padding: 2px 6px;
+    }
+
+    .selection-heading {
+      padding: 6px 8px;
+    }
+  }
+}

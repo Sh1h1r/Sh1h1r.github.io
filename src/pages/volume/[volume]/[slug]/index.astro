@@ -1,0 +1,34 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import TextmodeLayout from "@/layouts/TextmodeLayout.astro";
+import PhileShell from "@/features/philes/components/PhileShell.astro";
+import { getAllPhiles } from "@/features/philes/server";
+import { phileExcerpt } from "@/features/seo";
+
+export const getStaticPaths = (async () => {
+  const philes = await getAllPhiles();
+  return philes.map((phile) => ({
+    params: {
+      volume: String(phile.route.volume),
+      slug: phile.route.slug
+    },
+    props: { phile }
+  }));
+}) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { phile } = Astro.props;
+
+const hasCjk = phile.data.lang === "zh" || /[\p{Script=Han}]/u.test(`${phile.data.title}\n${phile.body}`);
+---
+
+<TextmodeLayout
+  lang={phile.data.lang}
+  title={phile.data.title}
+  description={phileExcerpt(phile)}
+  preloadCjk={hasCjk}
+  pageType="article"
+  publishedTime={phile.data.date}
+>
+  <PhileShell phile={phile} />
+</TextmodeLayout>

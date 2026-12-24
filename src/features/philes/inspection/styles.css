@@ -1,0 +1,117 @@
+@import "../../../styles/layers.css";
+
+@layer components.features {
+  .byte-inspector-toolbar {
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    background: var(--bg);
+  }
+
+  .byte-inspector-kind {
+    color: color-mix(in srgb, var(--fg) 60%, var(--bg));
+  }
+
+  .byte-inspector-rows {
+    padding: 6px 0;
+  }
+
+  .byte-inspector-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 8px 12px;
+    border-bottom: 1px solid color-mix(in srgb, var(--link) 22%, var(--bg));
+  }
+
+  .byte-inspector-controls label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    max-width: 100%;
+    color: color-mix(in srgb, var(--fg) 60%, var(--bg));
+  }
+
+  .byte-inspector-controls select {
+    min-width: 0;
+    max-width: 100%;
+    min-height: var(--selection-control-size);
+    padding: 2px 4px;
+    border: 1px solid color-mix(in srgb, var(--link) 30%, var(--bg));
+    background: var(--bg);
+    color: var(--link);
+    color-scheme: dark;
+  }
+
+  .byte-inspector-row {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 8px;
+    width: 100%;
+    min-height: var(--selection-row-size);
+    padding: 5px 12px;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    /* Firefox ESR otherwise excludes button text from native selection and Copy. */
+    user-select: text;
+  }
+
+  .byte-inspector-row:hover,
+  .byte-inspector-row:focus-visible {
+    background: var(--link-hover-bg);
+    color: var(--link-hover);
+  }
+
+  .byte-inspector-label {
+    color: color-mix(in srgb, var(--fg) 60%, var(--bg));
+  }
+
+  .byte-inspector-value {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+
+  .byte-inspector-note {
+    margin: 0;
+    padding: 0 12px 8px;
+    color: color-mix(in srgb, var(--fg) 65%, var(--bg));
+  }
+
+  @media (pointer: coarse) {
+    .byte-inspector-row {
+      align-items: center;
+    }
+
+    .byte-inspector-controls select {
+      /* Avoid the automatic form-control zoom on mobile Safari. */
+      font-size: 16px;
+    }
+  }
+}
+
+@layer responsive {
+  @media (max-width: 760px) {
+    .byte-inspector-rows {
+      padding: 4px 0;
+    }
+
+    .byte-inspector-controls {
+      gap: 6px 8px;
+      padding: 6px 8px;
+    }
+
+    .byte-inspector-controls label {
+      gap: 4px;
+    }
+
+    .byte-inspector-row {
+      padding: 2px 8px;
+    }
+
+    .byte-inspector-note {
+      padding: 0 8px 6px;
+    }
+  }
+}

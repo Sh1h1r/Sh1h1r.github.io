@@ -1,0 +1,11 @@
+---
+import TextmodeLayout from "@/layouts/TextmodeLayout.astro";
+import HomeScreen from "@/features/home/components/HomeScreen.astro";
+import { getAllVolumes } from "@/features/volumes/server";
+
+const volumes = await getAllVolumes();
+---
+
+<TextmodeLayout>
+  <HomeScreen volumes={volumes} />
+</TextmodeLayout>
