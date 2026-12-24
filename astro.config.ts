@@ -6,7 +6,6 @@ import { cvePagePath } from "./src/features/cves/index.ts";
 export default defineConfig({
   output: "static",
   site: config.site.url,
-  base: "/shihir-website",
 
   // Astro must reload its own site URL when the application config changes.
   integrations: [

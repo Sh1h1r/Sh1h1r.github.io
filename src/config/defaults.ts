@@ -17,7 +17,7 @@ export const defaultAppearance: AppearanceConfig = {
   },
   fonts: {
     asciiFamily: "gohu",
-    asciiUrl: "/shihir-website/assets/fonts/gohu-subset.woff",
+    asciiUrl: "/assets/fonts/gohu-subset.woff",
     asciiFormat: "woff"
   },
   sizing: {

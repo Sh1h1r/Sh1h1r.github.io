@@ -39,7 +39,7 @@ export default {
     description: "Shihir's personal website, projects, cybersecurity learning, and devlogs.",
 
     socialImage: {
-      src: "/shihir-website/assets/social/entropic-og.jpg",
+      src: "/assets/social/entropic-og.jpg",
       alt: "Shihir's personal website",
       type: "image/jpeg",
       width: 1200,
@@ -75,7 +75,7 @@ export default {
         items: [
           {
             label: "Read more about me",
-            href: "/shihir-website/about/"
+            href: "/about/"
           }
         ]
       },
@@ -84,11 +84,11 @@ export default {
         items: [
           {
             label: "IDS project",
-            href: "/shihir-website/projects/ids/"
+            href: "/projects/ids/"
           },
           {
             label: "TCP chat server",
-            href: "/shihir-website/projects/tcp-chat-server/"
+            href: "/projects/tcp-chat-server/"
           }
         ]
       },
@@ -97,7 +97,7 @@ export default {
         items: [
           {
             label: "What I'm currently learning",
-            href: "/shihir-website/learning/"
+            href: "/learning/"
           }
         ]
       },
@@ -106,7 +106,7 @@ export default {
         items: [
           {
             label: "Read my blogs and devlogs",
-            href: "/shihir-website/blogs/"
+            href: "/blogs/"
           }
         ]
       }
@@ -139,22 +139,22 @@ export default {
       {
         label: "GitHub",
         href: "https://github.com/Sh1h1r",
-        imageSrc: "/shihir-website/assets/88x31/github.png"
+        imageSrc: "/assets/88x31/github.png"
       },
       {
         label: "LinkedIn",
         href: "https://linkedin.com/in/shihir-yadav-34242434b",
-        imageSrc: "/shihir-website/assets/88x31/linkedin.png"
+        imageSrc: "/assets/88x31/linkedin.png"
       },
       {
         label: "E-mail",
         href: "mailto:shihir.yad@gmail.com",
-        imageSrc: "/shihir-website/assets/88x31/email.gif"
+        imageSrc: "/assets/88x31/email.gif"
       },
       {
         label: "Discord",
         href: "https://discord.com/users/882224550685835326",
-        imageSrc: "/shihir-website/assets/88x31/discord.gif"
+        imageSrc: "/assets/88x31/discord.gif"
       }
     ],
 
@@ -164,7 +164,7 @@ export default {
     // theme.appearance groups are colors, fonts, and sizing; supply only the
     // fields you want to override.
     // Optional theme.appearance.fonts example:
-    // { asciiFamily: "MyMono", asciiUrl: "/shihir-website/assets/fonts/my-mono.woff2",
+    // { asciiFamily: "MyMono", asciiUrl: "/assets/fonts/my-mono.woff2",
     //   asciiFormat: "woff2" }.
     // asciiFamily names the font; asciiUrl points to its file; asciiFormat
     // matches that file's format.
