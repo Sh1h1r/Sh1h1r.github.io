@@ -493,4 +493,33 @@
       }
     }
   }
+  /* Keep all personal buttons on one horizontal line */
+  /* Keep buttons in one row and align them with the homepage text */
+  .site-badges {
+    width: max-content;
+    max-width: none;
+    min-width: 0;
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+  
+  .site-badges .badge-panel {
+    width: max-content;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .site-badges .badge-actions {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 4px;
+    overflow: visible;
+    max-width: none;
+  }
+  
+  .site-badges .badge-actions > li {
+    flex: 0 0 auto;
+  }
 }

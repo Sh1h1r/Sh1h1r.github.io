@@ -50,60 +50,71 @@ export default {
     }
   },
   home: {
-    // Single-line text; sections/items can override prefix individually. ""
-    // omits it.
     sectionPrefix: undefined,
     itemPrefix: undefined,
-    // Home banner: undefined keeps the built-in Entropic art. Use a backtick
-    // string for custom multiline art.
-    asciiArt: undefined,
-    sections: [
-      {
-        title: "TL;DR",
-        items: [
-          {
-            label: "Cybersecurity enthusiast. Idealist. Purist."
-          },
-          {
-            label: "Offensive Security Researcher @RaptX",
-            // Link only this part of label; omit to link the whole text.
-            linkLabel: "@RaptX",
-            href: "https://raptx.org/",
-            external: true
-          },
-          {
-            label: "Vulnerability disclosures",
-            href: "/cves/"
-          }
-        ]
-      },
-      {
-        title: "Philes",
-        // include/exclude: volume number arrays; sort: "asc"/"desc".
-        volumes: {
-          sort: "asc",
-          showEmpty: false
+   asciiArt: `
+  ██████  ██░ ██  ██▓ ██░ ██  ██▓ ██▀███  
+▒██    ▒ ▓██░ ██▒▓██▒▓██░ ██▒▓██▒▓██ ▒ ██▒
+░ ▓██▄   ▒██▀▀██░▒██▒▒██▀▀██░▒██▒▓██ ░▄█ ▒
+  ▒   ██▒░▓█ ░██ ░██░░▓█ ░██ ░██░▒██▀▀█▄  
+▒██████▒▒░▓█▒░██▓░██░░▓█▒░██▓░██░░██▓ ▒██▒
+▒ ▒▓▒ ▒ ░ ▒ ░░▒░▒░▓   ▒ ░░▒░▒░▓  ░ ▒▓ ░▒▓░
+░ ░▒  ░ ░ ▒ ░▒░ ░ ▒ ░ ▒ ░▒░ ░ ▒ ░  ░▒ ░ ▒░
+░  ░  ░   ░  ░░ ░ ▒ ░ ░  ░░ ░ ▒ ░  ░░   ░ 
+      ░   ░  ░  ░ ░   ░  ░  ░ ░     ░
+   `,
+  
+     sections: [
+    {
+      title: "Hi, I'm Shihir",
+      items: [
+        {
+          label: "A CSE student diving into cybersecurity and exploring my interests."
         }
-      },
-      {
-        title: "Fields",
-        items: [
-          {
-            label: "Binary Exploitation"
-          },
-          {
-            label: "Windows Security"
-          },
-          {
-            label: "IoT Security"
-          },
-          {
-            label: "Automation"
-          }
-        ]
-      }
-    ]
-  },
+      ]
+    },
+    {
+      title: "about me",
+      items: [
+        {
+          label: "Read more about me",
+          href: "/about/"
+        }
+      ]
+    },
+    {
+      title: "projects",
+      items: [
+        {
+          label: "IDS project",
+          href: "/projects/ids/"
+        },
+        {
+          label: "TCP chat server",
+          href: "/projects/tcp-chat-server/"
+        }
+      ]
+    },
+    {
+      title: "learning",
+      items: [
+        {
+          label: "What I'm currently learning",
+          href: "/learning/"
+        }
+      ]
+    },
+    {
+      title: "blogs",
+      items: [
+        {
+          label: "Read my blogs and devlogs",
+          href: "/blogs/"
+        }
+      ]
+    }
+  ]
+},
   // Article features and reading behavior.
   philes: {
     // Inspect selected numbers and bytes. Defaults to true; false disables it.
@@ -124,147 +135,34 @@ export default {
   // clicked.
   // imageSrc: /assets/88x31/name.gif maps to public/assets/88x31/name.gif;
   // HTTP(S) image URLs also work.
-  buttons: {
-    // Shuffle once per production build (including Vercel); the order stays
-    // fixed until the next build.
-    // Defaults to true. Set false to use items order; local development always
-    // uses items order.
-    shuffleOnBuild: true,
-    items: [
-      {
-        label: "cubeyond.net",
-        href: "https://cubeyond.net/",
-        imageSrc: "/assets/88x31/button.gif"
-      },
-      {
-        label: "nikolan",
-        href: "https://nikolan.xyz/",
-        imageSrc: "https://nikolan.net/resources/88x31s/button.png"
-      },
-      {
-        label: "0xStrawHat",
-        href: "https://0xstrawhat.tech/",
-        imageSrc: "https://0xstrawhat.tech/images/buttons/strawhat.gif"
-      },
-      {
-        label: "GitHub",
-        href: "https://github.com/CuB3y0nd",
-        imageSrc: "/assets/88x31/github.png"
-      },
-      {
-        label: "E-mail",
-        href: "mailto:root@cubeyond.net",
-        imageSrc: "/assets/88x31/email.gif"
-      },
-      {
-        label: "MyAnimeList",
-        href: "https://myanimelist.net/animelist/CuB3y0nd",
-        imageSrc: "/assets/88x31/myanimelist.png"
-      },
-      {
-        label: "Last.fm",
-        href: "https://www.last.fm/user/CuB3y0nd",
-        imageSrc: "/assets/88x31/lastfm.png"
-      },
-      {
-        label: "Discord",
-        copyText: "CuB3y0nd#6307",
-        imageSrc: "/assets/88x31/discord.gif"
-      },
-      {
-        label: "IDA",
-        href: "https://auth.lol/",
-        imageSrc: "/assets/88x31/ida.png"
-      },
-      {
-        label: "Steam",
-        href: "https://steamcommunity.com/id/CuB3y0nd/",
-        imageSrc: "/assets/88x31/steam.gif"
-      },
-      {
-        label: "Minecraft",
-        href: "https://namemc.com/profile/EFLAGS.1",
-        imageSrc: "/assets/88x31/minecraft.png"
-      },
-      {
-        label: "PGP public key",
-        href: "/assets/pgp/public-key.asc",
-        imageSrc: "/assets/88x31/pgp.gif"
-      },
-      {
-        label: "Gentoo",
-        href: "https://www.gentoo.org/",
-        imageSrc: "/assets/88x31/gentoo.gif"
-      },
-      {
-        label: "Neovim",
-        href: "https://neovim.io/",
-        imageSrc: "/assets/88x31/neovim.gif"
-      },
-      {
-        label: "Portal",
-        href: "https://www.thinkwithportals.com/",
-        imageSrc: "/assets/88x31/portal.png"
-      },
-      {
-        label: "Rust",
-        href: "https://rust-lang.org/",
-        imageSrc: "/assets/88x31/rust.gif"
-      },
-      {
-        label: "Memos",
-        href: "https://memos.cubeyond.net/",
-        imageSrc: "/assets/88x31/memos.gif"
-      },
-      {
-        label: "Ko-fi",
-        href: "https://ko-fi.com/cub3y0nd",
-        imageSrc: "/assets/88x31/ko-fi.png"
-      },
-      {
-        label: "RSS",
-        href: "https://www.cubeyond.net/rss.xml",
-        imageSrc: "/assets/88x31/rss.png"
-      }
-    ],
-    // Set buttons.artwork to false or use one of these selection objects:
-    // { mode: "fixed", preset: "nagaraNozomi" } always displays that preset.
-    // { mode: "daily", timeZone: "Asia/Shanghai" } chooses once per calendar
-    // day in that time zone.
-    // { mode: "interval", hours: 6 } chooses every 6 hours on UTC boundaries;
-    // hours is an integer, 1..8760.
-    // { mode: "visit" } chooses on each page load; consecutive choices may
-    // repeat.
-    // { mode: "custom", artwork: {
-    //   source: "/assets/my-art.png", displayWidthPx: 240,
-    //   displayHeightPx: 160, placement: "top-right", badgeOverlapPx: 20
-    // } } displays your own image.
-    // In custom mode, the image settings live in buttons.artwork.artwork:
-    // source: /assets/my-art.png maps to public/assets/my-art.png; HTTP(S)
-    // image URLs also work.
-    // displayWidthPx/displayHeightPx set the rendered size in CSS pixels.
-    // placement accepts "top", "top-left", "top-right", "bottom",
-    // "bottom-left", "bottom-right", "left", "right".
-    // badgeOverlapPx controls overlap with the badge panel, in CSS pixels.
-    // Optional companion is a second image object with source, displayWidthPx,
-    // displayHeightPx, and placement: "bottom-left" or "bottom-right".
-    // With mode: "daily", "interval", or "visit", add buttons.artwork.presets
-    // to limit the pool, e.g. presets: ["catsTote", "nagaraNozomi"]. Use unique
-    // preset IDs; omit the field for all presets.
-    // An empty presets array is invalid.
-    artwork: {
-      mode: "daily",
-      // For mode: "daily" (required). IANA time zone defining the day boundary,
-      // e.g. "UTC".
-      timeZone: "Asia/Shanghai",
-      // For mode: "daily" or "interval". A non-empty string; changing it
-      // produces a different schedule.
-      seed: "entropic-artwork-v1",
-      // For mode: "daily", "interval", or "visit". Preset shown without
-      // JavaScript; null omits that image.
-      fallback: "nagaraNozomi"
+buttons: {
+  shuffleOnBuild: false,
+
+  items: [
+    {
+      label: "GitHub",
+      href: "https://github.com/Sh1h1r",
+      imageSrc: "/assets/88x31/github.png"
+    },
+    {
+      label: "LinkedIn",
+      href: "https://linkedin.com/in/shihir-yadav-34242434b",
+      imageSrc: "/assets/88x31/linkedin.png"
+    },
+    {
+      label: "E-mail",
+      href: "mailto:shihir.yad@gmail.com",
+      imageSrc: "/assets/88x31/email.gif"
+    },
+    {
+      label: "Discord",
+      href: "https://discord.com/users/882224550685835326",
+      imageSrc: "/assets/88x31/discord.gif"
     }
-  },
+  ],
+
+  artwork: false
+},
   theme: {
     // theme.appearance groups are colors, fonts, and sizing; supply only the
     // fields you want to override.
