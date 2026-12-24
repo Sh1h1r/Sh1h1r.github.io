@@ -75,7 +75,7 @@ export default {
         items: [
           {
             label: "Read more about me",
-            href: "/about/"
+            href: "/shihir-website/about/"
           }
         ]
       },
@@ -84,11 +84,11 @@ export default {
         items: [
           {
             label: "IDS project",
-            href: "/projects/ids/"
+            href: "/shihir-website/projects/ids/"
           },
           {
             label: "TCP chat server",
-            href: "/projects/tcp-chat-server/"
+            href: "/shihir-website/projects/tcp-chat-server/"
           }
         ]
       },
@@ -97,7 +97,7 @@ export default {
         items: [
           {
             label: "What I'm currently learning",
-            href: "/learning/"
+            href: "/shihir-website/learning/"
           }
         ]
       },
@@ -106,7 +106,7 @@ export default {
         items: [
           {
             label: "Read my blogs and devlogs",
-            href: "/blogs/"
+            href: "/shihir-website/blogs/"
           }
         ]
       }

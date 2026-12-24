@@ -6,6 +6,8 @@ import { cvePagePath } from "./src/features/cves/index.ts";
 export default defineConfig({
   output: "static",
   site: config.site.url,
+  base: "/shihir-website",
+
   // Astro must reload its own site URL when the application config changes.
   integrations: [
     {
@@ -13,7 +15,11 @@ export default defineConfig({
       hooks: {
         "astro:config:setup": ({ addWatchFile, injectRoute, config: astroConfig }) => {
           addWatchFile(new URL("./entropic.config.ts", astroConfig.root));
-          if (config.wkd.enabled) addWatchFile(new URL(config.wkd.publicKeyPath, astroConfig.root));
+
+          if (config.wkd.enabled) {
+            addWatchFile(new URL(config.wkd.publicKeyPath, astroConfig.root));
+          }
+
           if (config.cves.enabled) {
             injectRoute({
               pattern: cvePagePath,
@@ -25,9 +31,16 @@ export default defineConfig({
       }
     }
   ],
+
   image: {
-    service: sharpImageService({ webp: { lossless: true, effort: 6 } })
+    service: sharpImageService({
+      webp: {
+        lossless: true,
+        effort: 6
+      }
+    })
   },
+
   vite: {
     plugins: [tailwindcss()]
   }
